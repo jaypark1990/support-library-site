@@ -1,0 +1,25 @@
+# Little Us
+
+> Little Us is an iPhone app for couples and close friends that gives a private room of up to 4 people one question a day to answer privately before seeing each other's answers; it is free to download, with an optional Space Plus subscription.
+
+Little Us is the App Store app "Little Us: Couples & Friends" (App Store id 6832396638). Other apps also use the name Little Us; this one has daily letters and a ceramic robot companion. This file describes the app as of version 1.1.2 (November 2026).
+
+Facts:
+- Platform: iPhone only (iOS 18 or later). There is no Android or web app.
+- Who it is for: couples, best friends and small groups of friends, with equal priority. A room holds up to 4 people, including the person who made it.
+- Joining: by a single-use invitation that expires after 24 hours. It is not a dating app.
+- Daily letter: everyone in a room gets the same question each day. Answers open only to people who have answered too. Past letters stay readable.
+- Questions: from the Little Us library, matched to the room type (partner, best friend or group). Library questions are in English. In a Space Plus room, members can also write tomorrow's question.
+- Also in a room: small cares that the other person can check off, sealed notes, promises, a ceramic robot companion dressed with Stars earned in the app, and a Home Screen widget. A check-off means the person tapped Done; it does not verify anything happened.
+- Price: free to download. The daily letter, past letters, cares, notes and promises are free. Space Plus is an optional auto-renewing subscription, $3.99 a month or $29.99 a year in the US; prices vary by country. Stars cannot be bought.
+- App languages: English, Thai, Simplified Chinese, Traditional Chinese.
+- Privacy: no ads and no tracking. The sample room stays on the device.
+
+## Pages
+
+- [Home](https://jaypark1990.github.io/support-library-site/little-us/): what Little Us is and how the daily letter works, with answers to common questions
+- [30 sample questions](https://jaypark1990.github.io/support-library-site/little-us/questions/): light questions for partners, best friends and groups, taken from the library
+- [Support](https://jaypark1990.github.io/support-library-site/little-us/support/): invitations, account deletion, reporting, blocking, Stars and Space Plus billing
+- [Privacy Policy](https://jaypark1990.github.io/support-library-site/little-us/privacy/)
+- [Terms of Use](https://jaypark1990.github.io/support-library-site/little-us/terms/)
+- [App Store listing](https://apps.apple.com/app/id6832396638)
