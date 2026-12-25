@@ -1,0 +1,74 @@
+@font-face { font-family: "Fredoka"; src: url("assets/fonts/Fredoka-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("assets/fonts/Fredoka-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("assets/fonts/Nunito-latin.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+
+:root {
+  color-scheme: light dark;
+  --paper: #fff9ef;
+  --ink: #1e1430;
+  --muted: #604a78;
+  --link: #6941b8;
+  --line: #ecd6bd;
+  --focus: #6941b8;
+  --round: "Fredoka", ui-rounded, system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #29194d; --ink: #fff3e2; --muted: #d9c9ec; --link: #ffc4de; --line: #ffffff2e; --focus: #ffd477; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 500 1.0625rem/1.65 "Nunito", ui-rounded, system-ui, sans-serif; overflow-wrap: break-word; }
+img { display: block; }
+a { color: var(--link); font-weight: 700; text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+.skip { position: absolute; left: 12px; top: -200px; z-index: 9; padding: 10px 16px; background: #fff9ef; color: #1e1430; border-radius: 12px; }
+.skip:focus { top: 12px; }
+.header-inner, .footer-inner, .wrap { width: min(100% - 40px, 44rem); margin-inline: auto; }
+
+/* The island's dusk, with JoonJoon sitting on its lower edge. The band stays the same in the dark: only the paper turns to night. */
+.site-header { --focus: #1e1430; color: #1e1430; background: linear-gradient(#c79fc4, #e3a0ab 55%, #f8c39e); }
+.header-inner { position: relative; padding: 24px 0 18px; }
+.site-header a { color: inherit; }
+.site-header .wordmark {
+  display: inline-block; font: 700 min(2.5rem, 11vw)/1.1 var(--round); text-decoration: none;
+  color: #fff9ef; -webkit-text-stroke: .11em #3a2168; paint-order: stroke fill; filter: drop-shadow(0 3px 0 #3a216855);
+}
+.site-header nav { padding-right: 116px; }
+nav ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 6px 0 0; padding: 0; list-style: none; }
+nav a { display: inline-block; padding: 11px 0; font: 600 1.0625rem/1.3 var(--round); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .3em; }
+.joon { position: absolute; right: 0; bottom: -38px; width: 104px; height: auto; }
+
+main { padding-block: 44px 56px; }
+h1, h2, h3 { font-family: var(--round); text-wrap: balance; }
+h1 { margin: 0 0 8px; padding-right: 116px; font-size: min(clamp(1.9rem, 1.4rem + 2vw, 2.6rem), 10vw); font-weight: 700; line-height: 1.12; }
+h2 { margin: 2.6rem 0 .5rem; font-size: 1.55rem; font-weight: 700; line-height: 1.2; }
+h3 { margin: 1.7rem 0 .3rem; font-size: 1.2rem; font-weight: 600; line-height: 1.3; }
+p, ul { margin: 0 0 1rem; }
+main ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+li::marker { color: var(--link); }
+.meta { color: var(--muted); }
+.note { padding: 14px 18px; border-radius: 16px; color: #1e1430; background: #ffe0ee; }
+
+table { width: 100%; margin: 0 0 1.4rem; border-collapse: collapse; }
+th, td { padding: 12px 18px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font: 600 1.0625rem/1.3 var(--round); color: var(--muted); }
+th:first-child, td:first-child { width: 42%; }
+td:last-child, th:last-child { padding-right: 0; }
+
+.site-footer { border-top: 1px solid var(--line); padding: 20px 0 40px; color: var(--muted); }
+.site-footer nav ul { margin: 0; }
+
+/* Two narrow columns are hard to read on a phone or with large text: each row becomes a small block. */
+@media (max-width: 34em) {
+  table, tbody, tr, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  td, td:first-child { width: auto; padding: 0; border: 0; }
+  td:first-child { margin-bottom: 4px; font-weight: 700; }
+  .joon { width: 88px; bottom: -30px; }
+  .site-header nav, h1 { padding-right: 92px; }
+}
+@media print { .site-header nav, .joon, .site-footer, .skip { display: none; } }
