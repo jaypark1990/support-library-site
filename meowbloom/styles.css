@@ -78,7 +78,7 @@ a { color: inherit; }
 section { padding: clamp(48px, 7vw, 92px) var(--gutter); max-width: 1280px; margin: 0 auto; }
 .about { text-align: center; padding-block: clamp(36px, 5vw, 64px) 0; }
 .about p { max-width: 44rem; margin: 1rem auto 0; font-size: clamp(1.125rem, 1rem + .5vw, 1.375rem); text-wrap: pretty; }
-/* Three app screens, once their pictures exist. */
+/* Three app screens. On a small screen they are one row to swipe, with the next one peeking in. */
 .screens { padding-block: clamp(32px, 5vw, 64px) 0; }
 .screens ul { display: grid; grid-template-columns: repeat(3, minmax(0, 260px)); justify-content: center; gap: clamp(14px, 4vw, 56px); padding: 0; list-style: none; }
 .screens img { width: 100%; height: auto; border-radius: 9% / 4.2%; box-shadow: 0 18px 40px #29194d40; }
@@ -199,7 +199,9 @@ footer p { margin-top: 10px; color: #d9c9ec; font-size: .9375rem; }
   .sea { inset: 74% 0 0; }
   .horizon { bottom: 25%; }
   .letter, .missions, .promise, .far { grid-template-columns: minmax(0, 1fr); }
-  .screens ul { grid-template-columns: minmax(0, 260px); }
+  .screens { padding-inline: 0; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding-inline: 20px; scrollbar-width: none; }
+  .screens ul { width: max-content; margin-inline: auto; padding: 0 20px 44px; grid-template-columns: repeat(3, min(62vw, 240px)); gap: 16px; }
+  .screens li { scroll-snap-align: start; }
   .board { width: min(100%, 27.5rem); margin: 0 auto; }
   .board { padding: 32% 9% 12%; }
   .board ul { gap: 17px 10px; }
@@ -215,6 +217,7 @@ footer p { margin-top: 10px; color: #d9c9ec; font-size: .9375rem; }
   .facts dl { grid-template-columns: minmax(0, 1fr); }
   .facts dl div { grid-template-columns: minmax(0, 6.4rem) minmax(0, 1fr); }
   .nb { white-space: normal; }
+  .tagline .nb { white-space: nowrap; }
   .qa { columns: 1; }
 }
 
